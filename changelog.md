@@ -2,6 +2,19 @@
 ## Changelog - Rembrandt
 
 
+### v6.3.89 - 12th December 2026
+
+- Added `.pre-commit-scripts/check_lock_version.py` and a
+  `check-lock-version` hook in `.pre-commit-config.yaml`: it
+  refuses a commit whose staged `uv.lock` records a different
+  version for this project than `pyproject.toml`.
+- `.claude/rules/committing.md`: user-facing changes now update
+  the `docs/` page, with `README.md` kept as a short overview
+  that links to it. The "Sync the lock file" step now says every
+  version bump updates `uv.lock`'s own version line in the same
+  commit, using `check_lock_version.py --fix` on a non-code bump.
+
+
 ### v6.3.88 - 10th November 2026
 
 - Rotated changelog: archived 3 entries to `changelog/2026.md`.

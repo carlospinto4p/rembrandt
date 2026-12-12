@@ -42,17 +42,21 @@ uncommitted edits into its unrelated commit.
 2. **Update tests** the change requires, before committing.
 3. **Update version and changelog** per `versioning.md` —
    config/tooling changes count too (see below).
-4. **Update README.md** when user-facing behaviour changed: usage
+4. **Update the `docs/` page** when user-facing behaviour changed: usage
    examples for new methods or classes, updated examples for changed
-   signatures, docs for new configuration options.
+   signatures, docs for new configuration options. `README.md` stays a
+   short overview that links to those pages (owner, 7th November 2026).
 5. **Update CLAUDE.md** when rules change or new important patterns
    emerge.
-6. **Sync the lock file**: `uv sync --all-extras`, only when the bump
-   is **code-related** (source or dependency changes). For non-code
-   patch bumps (`.claude/` config, docs, changelog-only, cross-project
-   rule syncs) don't run `uv lock` to chase the self-referential
-   version. **If `uv.lock` changed by any route, commit it** — never
-   leave it dirty. Dev dependencies are PEP 735 groups, not extras: a
+6. **Sync the lock file**: every version bump updates `uv.lock`'s own
+   `version` line in the same commit; where the repo has the
+   `check-lock-version` pre-commit hook, it refuses the commit
+   otherwise. On a **code-related** bump (source or dependency
+   changes) run `uv sync --all-extras`. On a non-code bump (`.claude/`
+   config, docs, changelog-only, cross-project rule syncs) run
+   `uv run --no-sync python .pre-commit-scripts/check_lock_version.py
+   --fix`, which edits only that line, rather than `uv lock`. **If
+   `uv.lock` changed by any route, commit it** — never leave it dirty. Dev dependencies are PEP 735 groups, not extras: a
    bare `uv sync` restores everything, editable install included.
 7. **Commit** with a message in the format below, **always including
    `uv.lock`** when it changed.
