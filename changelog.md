@@ -2,6 +2,11 @@
 ## Changelog - Rembrandt
 
 
+### v6.3.90 - 13th December 2026
+
+- Rotated changelog: archived 2 entries to `changelog/2026.md`.
+
+
 ### v6.3.89 - 12th December 2026
 
 - Added `.pre-commit-scripts/check_lock_version.py` and a
@@ -239,13 +244,3 @@
     staged files, and a literal `.` overrode that to format the whole
     tree.
   - Pushed from programme's canonical `python-base` skeleton (v4.83.1).
-
-
-### v6.3.60 - 10th July 2026
-
-- Rotated changelog: archived 2 entries to `changelog/2026.md`.
-
-
-### v6.3.59 - 4th July 2026
-
-- Rotated changelog: archived 2 entries to `changelog/2026.md`.
