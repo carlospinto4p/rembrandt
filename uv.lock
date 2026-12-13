@@ -423,7 +423,7 @@ wheels = [
 
 [[package]]
 name = "rembrandt"
-version = "6.3.91"
+version = "6.3.92"
 source = { editable = "." }
 dependencies = [
     { name = "aiosqlite" },
