@@ -2,6 +2,13 @@
 ## Changelog - Rembrandt
 
 
+### v6.3.91 - 13th December 2026
+
+- Updated `.claude/rules/committing.md` from programme: the
+  sentence about committing `uv.lock` in the lock-file step is
+  rewrapped to the line length. No wording changed.
+
+
 ### v6.3.90 - 13th December 2026
 
 - Rotated changelog: archived 2 entries to `changelog/2026.md`.
