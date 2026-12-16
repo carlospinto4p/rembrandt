@@ -1,6 +1,6 @@
 [project]
 name = "rembrandt"
-version = "6.3.92"
+version = "6.3.93"
 description = "A general-purpose spaced-repetition library for any subject."
 license = "MIT"
 license-files = ["LICENSE"]
