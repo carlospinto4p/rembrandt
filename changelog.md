@@ -2,6 +2,12 @@
 ## Changelog - Rembrandt
 
 
+### v6.3.94 - 22nd December 2026
+
+- Corrected `.claude/rules/testing.md`: the unit tests are in `tests/unit/`,
+  and it no longer refers to a rule that is not in this repository.
+
+
 ### v6.3.93 - 16th December 2026
 
 - Rotated changelog: archived 3 entries to `changelog/2026.md`.

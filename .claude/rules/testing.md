@@ -10,7 +10,7 @@ version: 1.0
 
 | Suite | Location | Runs with | Purpose |
 |-------|----------|-----------|---------|
-| Unit | `tests/` | `uv run pytest tests/ -v` | Fast, isolated, no real data |
+| Unit | `tests/unit/` | `uv run pytest tests/unit/ -v` | Fast, isolated, no real data |
 
 **Unit tests** use fixtures and temporary paths (`tmp_path`).
 They never depend on external services or real data files.
@@ -32,8 +32,8 @@ They never depend on external services or real data files.
   files.
 - Prefer `tmp_path` (built-in) for temporary files/databases.
 - Use `@pytest.fixture` without parentheses for consistency.
-- For SQLite-backed fixtures, use the session-scoped template
-  pattern — see the shared `testing-python` rule.
+- For SQLite-backed fixtures, build the schema once per session, then
+  give each test its own copy of that database.
 
 ## Assertions
 
