@@ -2,6 +2,11 @@
 ## Changelog - Rembrandt
 
 
+### v6.3.95 - 23rd December 2026
+
+- Rotated changelog: archived 2 entries to `changelog/2026.md`.
+
+
 ### v6.3.94 - 22nd December 2026
 
 - Corrected `.claude/rules/testing.md`: the unit tests are in `tests/unit/`,
@@ -220,18 +225,3 @@
   a lock file's self-referential version drifting by a patch after a
   non-code bump is expected and harmless — not something to chase
   across repos.
-
-
-### v6.3.65 - 25th July 2026
-
-- Rotated changelog: archived 5 entries to `changelog/2026.md`.
-
-
-### v6.3.64 - 24th July 2026
-
-- `CLAUDE.md`: replaced the superseded **Core Rules** periodic-review
-  trigger with the backlog-depth rule — when `/backlog` shows fewer
-  than 5 open items, propose `/scan`, `/improvements`, and `/prune`.
-  The old "Every 6-7 versions" cadence also named `/refactor` and
-  `/optimize`, neither of which is a real skill. Pushed from the
-  programme registry via `sync-config --types section`.
