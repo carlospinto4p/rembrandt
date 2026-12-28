@@ -2,6 +2,11 @@
 ## Changelog - Rembrandt
 
 
+### v6.3.98 - 28th December 2026
+
+- Rotated changelog: archived 3 entries to `changelog/2026.md`.
+
+
 ### v6.3.97 - 26th December 2026
 
 - Removed the `warn-unstaged-claude` pre-commit check and its script. It never
@@ -217,28 +222,3 @@
 ### v6.3.69 - 28th July 2026
 
 - Rotated changelog: archived 4 entries to `changelog/2026.md`.
-
-
-### v6.3.68 - 27th July 2026
-
-- Updated `.claude/rules/committing.md` from canonical: added a
-  "Concurrent Sessions" section covering the cross-session
-  commit-pollution hazard (check `git status --porcelain`
-  immediately before every commit, stage by name, diff before
-  re-shipping a change another session already committed).
-
-
-### v6.3.67 - 26th July 2026
-
-- Redeployed the hardened `scripts/changelog-add.sh`: guards against
-  the CWD-relative wrong-repo footgun (comparing the target
-  changelog's version against the wrong repo's manifest when invoked
-  from outside its own directory).
-
-
-### v6.3.66 - 25th July 2026
-
-- Updated `.claude/rules/committing.md` from canonical: clarifies that
-  a lock file's self-referential version drifting by a patch after a
-  non-code bump is expected and harmless — not something to chase
-  across repos.
