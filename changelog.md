@@ -2,6 +2,15 @@
 ## Changelog - Rembrandt
 
 
+### v6.3.99 - 31st December 2026
+
+- Updated the comments and help text of two changelog scripts from their
+  shared source. They no longer name other projects, and what they do has
+  not changed.
+  - `scripts/changelog-add.sh`
+  - `.pre-commit-scripts/check_changelog_headers.sh`
+
+
 ### v6.3.98 - 28th December 2026
 
 - Rotated changelog: archived 3 entries to `changelog/2026.md`.
