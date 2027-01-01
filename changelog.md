@@ -2,6 +2,11 @@
 ## Changelog - Rembrandt
 
 
+### v6.3.100 - 1st January 2027
+
+- Rotated changelog: archived 2 entries to `changelog/2026.md`.
+
+
 ### v6.3.99 - 31st December 2026
 
 - Updated the comments and help text of two changelog scripts from their
@@ -219,15 +224,3 @@
 ### v6.3.71 - 31st July 2026
 
 - Rotated changelog: archived 2 entries to `changelog/2026.md`.
-
-
-### v6.3.70 - 30th July 2026
-
-- Pruned the stale `Read(credentials/**)` deny from `.claude/settings.json`
-  (superseded by the git-aware `block-read-secrets` hook, fleet-wide
-  `push_to_projects.py --types projectperms` sync).
-
-
-### v6.3.69 - 28th July 2026
-
-- Rotated changelog: archived 4 entries to `changelog/2026.md`.
